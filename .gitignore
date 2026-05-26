@@ -1,0 +1,24 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# Reference / source material (not the deliverable) and personal documents
+insights.pdf
+Honours_Portfolio*.pdf
+Honours*Presentation*
+Honours*manual*guide*.pdf
+Leadership*masterclass*.pdf
+presentatie*.pdf
+Honours_Biomimicry_Progress.pdf
+Honours_Research_Document.pdf
+fotomissie/
+WhatsApp*
+
+# Raw / duplicate source images not used in the document
+image*.png
+nature retreat*

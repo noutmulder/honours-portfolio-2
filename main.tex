@@ -1,0 +1,437 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- encoding & fonts ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+
+% ---------- layout ----------
+\usepackage[a4paper,margin=2.7cm]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}
+\setstretch{1.10}
+\usepackage{parskip}
+
+% ---------- graphics, tables, lists ----------
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{caption}
+\captionsetup{font=it,labelfont=bf,labelsep=colon}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=2pt}
+
+% ---------- hyperlinks ----------
+\usepackage[hidelinks]{hyperref}
+
+% ---------- helper: include image if file exists, otherwise show a placeholder ----------
+\newcommand{\optfig}[3]{%
+  \IfFileExists{#1}{%
+    \begin{figure}[h!]\centering\includegraphics[width=#2]{#1}\caption{#3}\end{figure}%
+  }{%
+    \begin{figure}[h!]\centering
+      \fbox{\parbox{#2}{\centering\vspace{1.2cm}\textit{[image placeholder]}\vspace{1.2cm}}}
+      \caption{#3}
+    \end{figure}%
+  }%
+}
+
+% ---------- title page metadata ----------
+\title{Personal Profile of Excellence \\[2pt] \large Semester 2, Honours Programme}
+\author{Nout Mulder}
+\date{May 2026}
+
+\begin{document}
+
+% =====================================================================
+% TITLE PAGE
+% =====================================================================
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+
+{\Huge\bfseries Personal Profile of Excellence\par}
+\vspace{0.3cm}
+{\Large Semester 2, Honours Programme\par}
+
+\vspace{1.5cm}
+{\large Nout Mulder\par}
+\vspace{0.4cm}
+{\large May 2026\par}
+
+\vspace{1.2cm}
+\includegraphics[width=0.85\textwidth]{cover.jpg}
+\\[6pt]
+{\small\itshape Marbeau, Max and me in front of the ZonKlaar workshop, May 2026}
+
+\vfill
+\begin{minipage}{0.45\textwidth}\centering
+  \IfFileExists{logo_inholland.png}{\includegraphics[height=1.3cm]{logo_inholland.png}}{\textit{[inholland logo]}}
+\end{minipage}\hfill
+\begin{minipage}{0.45\textwidth}\centering
+  \IfFileExists{logo_honours.png}{\includegraphics[height=1.3cm]{logo_honours.png}}{\textit{[honours logo]}}
+\end{minipage}
+\end{titlepage}
+
+% =====================================================================
+% TABLE OF CONTENTS
+% =====================================================================
+\tableofcontents
+\thispagestyle{empty}
+\newpage
+
+% =====================================================================
+\section{Introduction}
+% =====================================================================
+This portfolio is the second chapter of a journey that started a year ago. Where my Semester~1 profile was about \emph{me}, my values, my ambitions, the kind of leader I was starting to become, this semester has been about \emph{we}: how I relate to others, how I work inside a team, and how I respond when a real client puts a real problem on the table.
+
+The theme of Semester 2 is \emph{Nature inspired innovation}. Everything I will write about in this document is anchored to that: the biomimicry masterclasses, the nature retreat, the ZonKlaar project that became our team's main work, the Insights Discovery session that gave me a much sharper picture of who I actually am in a group, and the coaching conversations that helped me make sense of all of it.
+
+I wrote this portfolio honestly. There are parts I'm proud of, and parts where I noticed things about myself that I would rather not have seen, but those are exactly the parts where the growth happened. If I ever come back to this document in a few years, I want it to read like a faithful snapshot of where I stood in May 2026, not like a clean story written for a deadline.
+
+% =====================================================================
+\section{Personal Meaning of Excellence: Revisited}
+% =====================================================================
+A year ago I wrote that excellence, to me, meant ``consistently doing your best, even when no one is watching, and not settling for `good enough' when you know you can do better.'' I still believe that. It is still the sentence I would put on a wall.
+
+But this semester I added a second layer to it. Excellence is not only about perfecting your own work in private. It is also about being honest about \emph{how} you work with other people, and, sometimes, about doing the thing that does not come naturally because the team needs it.
+
+For me that thing is speaking up before an idea is finished. My natural move is to keep a thought to myself until I can present it cleanly, fully-formed, with the reasoning lined up behind it. That habit serves me when I am writing code or a report on my own. In a team, it costs the group time, because half of my thinking never makes it into the room. This semester I have been practising the opposite: half-ideas, out loud, early, even when they are wrong. It feels uncomfortable. It also produces better outcomes. That is excellence too, it just does not look as tidy from the outside.
+
+% =====================================================================
+\section{Insights Discovery: A Mirror to Myself}
+% =====================================================================
+On 24 January 2026 I completed the Insights Discovery Preference Evaluator, and on 11~March we discussed the results during Masterclass~3. This was, without exaggeration, the most useful single session of the semester for me.
+
+\subsection{The numbers}
+
+\begin{table}[h!]\centering
+\begin{tabular}{lcccc}
+\toprule
+ & Blue & Green & Yellow & Red \\
+\midrule
+Persona (conscious) & 73\% & 55\% & 54\% & 48\% \\
+Persona (less conscious) & 46\% & 52\% & 27\% & 45\% \\
+\bottomrule
+\end{tabular}
+\caption{My Insights Discovery colour energies.}
+\end{table}
+
+\noindent
+My \emph{Conscious Wheel Position} came out as \textbf{53, Observing Coordinator (Accommodating)}. The \emph{Less Conscious} position is \textbf{12, Supporting Coordinator (Focused)}. Preference flow: 35.3\%.
+
+\optfig{insights_wheel.png}{0.55\textwidth}{The Insights Discovery 72 Type Wheel, with my conscious (53) and less conscious (12) positions.}
+
+\subsection{What felt true the moment I read it}
+
+The strengths list felt fair: \emph{neat, tidy and thorough}; \emph{sets high standards for himself and others}; \emph{good powers of concentration}; \emph{will work late to get the job done}. I have heard versions of those sentences from teachers and friends my whole life. It was reassuring to see them in writing.
+
+What struck me more, though, was a single sentence about my style: ``\emph{Although others may comment on his serene demeanour, he himself may report that he is feeling quite worried and distressed. His observed behaviour does not always match his inner state.}'' I read that twice. It described something about me that I had never put into words, the gap between how calm I look and how anxious I sometimes am underneath.
+
+\subsection{What I did not want to read, but recognised}
+
+The ``Possible Weaknesses'' and ``Blind Spots'' sections were harder. The phrases that stuck:
+
+\begin{itemize}
+  \item ``May fail to communicate new ideas which then remain, or get lost in his mind.''
+  \item ``Tendency to over-analyse before acting.''
+  \item ``Tendency towards perfectionism which leads him to refine and polish his ideas to a point where they may even fail to emerge.''
+  \item ``Sensitive to criticism of his work.''
+  \item ``May have difficulty `switching off' from work.''
+\end{itemize}
+
+I recognised every one of these. The perfectionism one in particular, the one about reworking an idea until it never quite emerges, is something I have caught myself doing on the ZonKlaar project several times this semester. I would have a direction I wanted to suggest, then I would keep turning it over in my head until the moment to suggest it had passed.
+
+\subsection{The Yellow drop}
+
+The thing that surprised me most was the difference between my conscious and less-conscious Yellow energy: \textbf{54\% on the surface, 27\% underneath}. In Insights language, Yellow is the sociable, extraverted, ``be alive and entertaining'' energy.
+
+Reading that gap, I recognised something I have always sensed but never articulated: the sociable side I show in a group costs me real energy. Underneath, I am much quieter and more focused. It explained why I feel drained after a full Wednesday of masterclasses even when I have enjoyed the day. It also explained why my best work tends to come the morning after, when I have had a quiet evening to digest what I heard.
+
+That insight changed how I structured the rest of the semester. I started planning quiet time after group days instead of stacking commitments on top of them. I also stopped feeling guilty about it.
+
+\subsection{The opposite type}
+
+My opposite Insights type is the \emph{Motivator} (Extraverted Intuitive). The profile says I will tend to see Motivators as ``too optimistic about what they and other people can produce'', hasty, indiscreet, big-ego. Reading that, I thought immediately of a few people I had quietly written off during group work without ever quite admitting it to myself. I had been judging them through my own lens (``too fast, too loud, not thorough'') instead of understanding that they were operating from a different default. That was an uncomfortable thought, but a useful one.
+
+\subsection{What I took from the session}
+
+Three things I am taking forward from the Insights session:
+
+\begin{enumerate}
+  \item Speak the half-idea before I smooth it over. ``Get it out of my mind'' is now a deliberate move.
+  \item Protect the quiet hours after a high-Yellow day. They are not a luxury; they are how I recover.
+  \item When someone's style annoys me, check whether I am responding to \emph{them} or to the fact that they sit on the opposite side of the wheel from me.
+\end{enumerate}
+
+% =====================================================================
+\section{The Nature Retreat}
+% =====================================================================
+The Nature Retreat in April was the most memorable single day of the semester. I had expected something soft, a few exercises in the woods, a long lunch, and was caught off guard by how genuinely affecting it was.
+
+\subsection{Inspiration from nature, the blindfolded exercise}
+
+The way we did this assignment was the part that stayed with me. We worked in pairs. One of us put on a blindfold; the partner led the blindfolded person to a natural object in the surroundings and put it in their hands. The blindfolded person then had to describe it using as many sensory descriptors as possible: surface (smooth, rough, mossy, hairy, holes, fibres), shape (round, elongated, curved, straight), flexibility (rigid, brittle, elastic), whether it had different sides, whether one feature stood out more than the others. The partner wrote everything down on a worksheet. Once the list was full, the blindfolded person had to think about what each descriptor might be \emph{for}, in a biological sense, what function that property serves the organism it belongs to. Only then could they guess what they were holding. Then we swapped roles and moved to a new spot.
+
+\optfig{nature-exercise.png}{0.65\textwidth}{The patch of pine, heath and bare birch where we did the blindfolded exercise.}
+
+It took me a while to get into it. With my eyes closed I noticed I was reaching for the visual word first (``it feels round, like a pine cone'') instead of describing what my hand actually knew. The object my partner had put in my hands was, in fact, a pine cone, and once I stopped trying to name it and started naming the qualities, the exercise opened up. I felt five things: \emph{stekelig} (spiky), \emph{hard}, \emph{droog} (dry), \emph{gelaagd} (layered), and \emph{licht} (light).
+
+The second half of the exercise was the part that actually made me think. For each quality I had felt, I had to work out what it might be \emph{for}, what function it serves the cone. That turned a list of adjectives into something closer to reverse-engineering:
+
+\begin{center}\begin{tabularx}{0.92\textwidth}{lX}
+\toprule
+\textbf{What I felt} & \textbf{What I reasoned it might be for} \\
+\midrule
+Stekelig (spiky) & Self-defence. The points make it awkward for an animal to pry the cone open and eat the seeds before they are ready. \\
+Hard & Protection. A rigid, woody shell shields the seeds inside until the conditions are right. \\
+Droog (dry) & A signal. A dried-out cone has opened its scales; dryness is the cue that it is time to let the seeds go. \\
+Gelaagd (layered) & Mechanism. The overlapping scales open and close, sheltering the seeds and releasing them gradually rather than all at once. \\
+Licht (light) & Dispersal. Light enough to be carried or to tumble away from the parent tree, spreading the seeds further than they would fall straight down. \\
+\bottomrule
+\end{tabularx}\end{center}
+
+\optfig{nature-worksheet.png}{0.45\textwidth}{The blindfolded-exercise worksheet, in the sand.}
+
+What surprised me was that I could not find a single property that was just \emph{there} for no reason. Every quality I had felt turned out to have a plausible job: defence, protection, timing, mechanism, dispersal. That was the first time the biomimicry idea clicked for me as something more than a slogan. In nature, form follows function all the way down; nothing about the cone is decorative. Once you have seen one object that way, you start asking the same question about everything: \emph{what is this property for?} That is exactly the question the ZonKlaar project would later force us to ask in earnest.
+
+\subsection{The cooking, and the cohort}
+
+Mauro cooked dinner for us at the retreat, two Neapolitan dishes: \emph{Melanzane a funghetto} (``aubergine mushroom style'', cut into small cubes and tossed through a tomato sauce with basil) and \emph{Zucchine alla Scapece} (fried courgette rounds dressed with an emulsion of olive oil, white wine vinegar, garlic and mint, rested for a couple of hours in the fridge). He sent us the recipes by email afterwards, which I have kept.
+
+I am writing about the dinner in a portfolio about leadership because of what it did to the group. Up to that day the cohort had been pleasant but a bit reserved with each other, masterclasses are short, you sit, you go home. A long shared meal, cooked by one of the lecturers, with no agenda except eating well, did more for the team feeling than any teamwork exercise could have. I noticed I was talking with people I had barely spoken to before. By the end of the evening, the cohort felt like a cohort.
+
+That was a small leadership lesson on Mauro's side, too. He did not stand up and \emph{tell} us to bond; he just cooked for us and let it happen. The Insights profile would call that ``creating the environment in which people will motivate themselves.'' It worked.
+
+\subsection{The chalets weekend}
+
+The retreat was a single day on the official programme, but it felt like a waste to drive home straight afterwards, so I floated the idea of renting a few chalets at a campsite nearby and making a weekend of it as a cohort. The idea was the easy part. Marbeau took it from there and managed everything: she picked the place, sorted the booking, divided who slept where, and made sure everyone knew where to be.
+
+That split is worth writing down, because it is a small picture of how I work and how I want to grow. Having the idea is the kind of initiative I am comfortable with; it happens in my head and I only have to say it out loud. Turning it into a booking, a plan and twenty people in the right place is a different skill, and the weekend only happened because both halves were there.
+
+That evening we cooked together at the chalets, sat outside around a campfire, and talked for hours. Nothing on the programme. No assignment, no reflection form, no facilitator. Just the cohort, a fire, and a long evening. It is the part of the whole semester I would least want to give up. It also taught me something quietly: a half-sentence of initiative, said out loud, can turn into a weekend nobody forgets. I want to say more of those half-sentences.
+
+% =====================================================================
+\section{Sustainability, and the Vague-Assignment Problem}
+% =====================================================================
+I want to be honest about the sustainability strand of the semester, because it is the part where my growth was smallest, and the reasons are worth writing down.
+
+By the time the sustainability masterclasses started, I already had a fairly firm picture of what the Sustainable Development Goals look like, why circular economies matter, why fossil chemistry is a problem. Most of that comes from school and from my own reading. The masterclass content covered, in a more structured form, things I already broadly agreed with.
+
+That is a privileged thing to say, and I am aware of how it reads. I do not mean the material was not valuable; I mean that for me the \emph{marginal} insight per hour was smaller here than in, say, the biomimicry sessions or the Insights session, where I genuinely picked up vocabulary I did not have before.
+
+What I noticed in myself, though, is that the moment a session moved from sustainability \emph{content} into sustainability \emph{as a personal exercise}, I disengaged. Several times this semester we were asked to write down our values, pick a personal sustainability principle, or reflect on ``what kind of nature person I am'', and I would do the exercise correctly but flat. The Insights profile names this exactly: ``may be slow or unwilling to express his true feelings'' and ``modesty or reticence may prevent timely interventions.'' When an exercise feels vague, my Blue-energy default is to give a tidy answer that does not really commit to anything. I noticed it, then I let it pass. That is something I want to call out here so I remember it for Semester 3.
+
+\subsection{The animal-card experiment}
+
+One of those exercises had a deck of about sixty animal portraits laid out across the room. The instruction was to pick the animal you felt drawn to, or to let a partner pick one for you, then read the text on the back, which paired the animal with a quality and a short reflection. It is the type of exercise I would normally do dutifully without engaging.
+
+\begin{figure}[h!]\centering
+\begin{minipage}{0.45\textwidth}\centering\includegraphics[width=\linewidth]{animal-frog.jpg}\end{minipage}\hfill
+\begin{minipage}{0.45\textwidth}\centering\includegraphics[width=\linewidth]{animal-tiger.jpg}\end{minipage}
+\caption{The two cards that ended up in my hand, the frog and the tiger.}
+\end{figure}
+
+What surprised me is that the two cards that ended up in my hand were quite accurate.
+
+The first was the \textbf{frog}, paired with the keyword \emph{Veranderen} (changing). The text on the back read: \emph{``Ik doorloop elke stap van mijn ontwikkeling. Alle ervaringen die ik hierbij opdoe, zijn voor mij een groot cadeau.''} The reading note pointed out that a frog goes through a complete biological transformation: gills to lungs, swimming to jumping, fish-diet to insect-diet. The whole organism reorganises around a new environment.
+
+The second was the \textbf{tiger}, paired with the keyword \emph{Toegerust zijn} (being equipped). The text read: \emph{``Ik heb alles wat ik nodig heb om mijn leven te leven. Ik voel mijn kracht en mijn mogelijkheden. Wat er ook gebeurt, ik ben er klaar voor.''} The note described the tiger as already carrying everything it needs: speed, vision, endurance, the capacity to take down prey heavier than itself.
+
+If you had asked me before the exercise to pick two animal metaphors for myself, I would not have chosen those two. Reading them next to each other, though, I noticed they captured a tension I actually carry. The frog quote is the part of me that wants every experience to be a gift on the way to becoming someone different, the long-term-learner reflex I wrote about in my Semester 1 shield. The tiger quote is the part of me that, on a good day, knows it is already sufficient and does not need to keep transforming to feel ready. My Insights blind-spot, the one about under-claiming, about not feeling \emph{toegerust} even when I objectively am, lives right between those two cards.
+
+What I want to be honest about, though, is that the recognition stayed at the level of recognition. The cards fitted me, I noticed they fitted me, and then I moved on. The exercise did not actually do much with me emotionally, which is, I think, the whole point of a card like this and the part where I most clearly underdelivered as a participant. I noted the accuracy, filed it away, and walked on. It is the same pattern I described above: an accurate piece of feedback, neatly received, but not quite allowed to land.
+
+\subsection{A personal START}
+
+One of the tools the sustainability strand of the programme uses is the \emph{START} worksheet, which asks you to write down your own position on sustainability instead of the abstract case for it. Five steps: \emph{Stay aware}, \emph{Transform barriers}, \emph{Act from equality}, \emph{Realise connection}, \emph{Take responsibility}. The exercise overlaps in places with Covey's first three habits from my Semester 1 portfolio (especially \emph{Begin with the End in Mind} and \emph{Put First Things First}). What follows is the version I would put on paper today.
+
+\textbf{S: Stay aware.}
+
+\textit{Where I stand on sustainability.} ZonKlaar is a company that already takes sustainability seriously; that is why the assignment exists in the first place. What this semester has shifted in me is that there is almost always a better answer somewhere in nature than in the chemistry we currently use, even when the current process is doing its job. The interesting question stopped being ``is this bad'' and became ``is there a more elegant route that nature already uses for the same problem''. That is the lens I want to keep.
+
+\textit{Personal ``Why''.} From my Semester 1 shield: I want to build the kind of life and the kind of work that I would be proud to hand to my future children. Sustainability fits into that quite naturally. I do not want them to inherit a world that is busy paying back our shortcuts, and I do want them to see that good work and care for the planet are not separate disciplines. Covey's \emph{Begin with the End in Mind} and \emph{Put First Things First} from my Semester 1 portfolio are the personal versions of the same instinct.
+
+\textbf{T: Transform barriers.}
+
+\textit{Barriers and blocking systems.} The hardest barrier I noticed this semester is my own. I have a perfectionism reflex, the Insights blind-spot of fine-tuning an idea until it never leaves my head, which slows me down when I should be committing to imperfect-but-real directions. Bigger systemic barriers exist too: cost, regulation, the comfort of ``the current way works'', the slow pace at which industries adopt new chemistry. Those I cannot move from where I sit. The personal one I can.
+
+\textit{What I choose to be leading.} Honestly, my current contribution tends towards the structural one: writing the careful emails, holding the documentation, asking the slow question that resets a conversation. That is what I am best at today, and I am not going to pretend otherwise. It is not where I want to stay. The thing I want to grow into is being a better leader in the broader sense: bringing direction, picking the moment, and turning the initiative I am comfortable with (having the idea, like the chalets weekend) into the harder kind (carrying it through). The structural strength stays. The rest is the work.
+
+\textit{New ways of thinking and acting.} Backcast from the end state rather than push forward from today (Covey's habit~2 with a planet attached). Prefer prevention before correction. Stop tinkering in private and bring half-formed ideas into the team earlier.
+
+\textbf{A: Act from equality.}
+
+\textit{Meaning of ``equality''.} In our team, equality means treating Marbeau, Max and myself as capable peers with different rhythms who pick up what is needed when time allows. We do not have a hierarchy and we do not really need one. Across stakeholders it means treating Tino and Bart Kraak as equals as well, not as request-sources or final authorities but as people in their own iteration.
+
+\textit{My unique value.} What I bring today is care and structure: the documentation that holds, the slow read, the careful email. The Insights profile picked this out as ``neat, tidy and thorough'' and ``good powers of concentration''. That is real and I am glad to have it. The value I want to build on top of that is the leadership side, which I am still learning.
+
+\textbf{R: Realise connection.}
+
+\textit{Connections.} With myself: the Insights work I described in \S3, naming the perfectionism reflex, protecting quiet time after intense group days. With others: the team dynamic with Marbeau and Max, the cohort feeling that emerged at the retreat, the back-and-forth with Tino and Bart Kraak. I have learned more about how I work with other people this semester than I would have predicted at the start of it. With the earth: I have spent a semester thinking about how nature itself manages problems we usually throw chemistry at. That lens stays.
+
+\textit{Where I want to stand for (guidelines and principles).}
+\begin{enumerate}
+  \item Prevention over correction.
+  \item Real things over abstractions.
+  \item The slow question over the fast answer.
+  \item Look at what nature already does before designing something from scratch.
+\end{enumerate}
+
+\textbf{T: Take responsibility.}
+
+\textit{My contribution to a sustainable world.} The immediate scale is the ZonKlaar work, where I want to leave the team and the client in a better position than where we started, regardless of whether the project ends with a clean answer or with an honest set of open questions. The longer scale is professional: I want to bring engineering rigour and patience into the sustainability conversation, in whichever industry I end up in.
+
+\textit{Concrete actions.}
+\begin{enumerate}
+  \item Keep showing up well in the ZonKlaar work between now and the finale. Treat the time we have left as time to learn and contribute, not to ``close'' something.
+  \item Pursue the robotics master from my Semester 1 shield, and bring this semester's lens (nature-first, patience with not-knowing) into industrial design work afterwards.
+  \item Between now and the final pitch: keep sharing rough drafts earlier (the current GROW goal), and start taking small initiative moves of my own (booking, organising, picking the moment) rather than always playing the supporting role.
+\end{enumerate}
+
+\subsection{What I want to take forward}
+
+That is what I now want from the sustainability strand of the programme, and from this kind of exercise in general: less general framing of why nature and sustainability matter, more concrete exercises like the ZonKlaar project, where sustainability is a specific constraint on a specific decision. When the assignment is concrete, my engagement is total. When it is general, I default to giving a clean answer that does not actually commit me to anything. Recognising that is half the work. The other half, doing the soft exercise sincerely anyway, is something I want to push myself on in Semester 3.
+
+% =====================================================================
+\section{The ZonKlaar Project}
+% =====================================================================
+The main team project this semester was for \textbf{ZonKlaar}, a company that cleans sails, tents and other technical textiles, and that already takes sustainability seriously. The brief was to look at whether a more nature-inspired route could improve on the chlorine bleach they currently use. I worked on it with Marbeau Verhelst and Max Wevers. Mauro Gallo was our coach. Tino Schurer was the client.
+
+I want to write this section about what the project did to \emph{me}, not about the project itself. The research, the species lists, the design candidates, the open questions, those live in the team's working documents and the project is not finished anyway. What follows is the part of the project that was mine to learn from.
+
+\subsection{The biomimicry move}
+
+The biggest mindset shift this semester came from Masterclass~2. We had walked in with a chemistry question, ``what is a greener fungicide than bleach?'', and the biomimicry workflow taught me to translate the technical question into a biological one before going to look for answers. How does nature prevent organisms from attaching to a surface? How does nature keep a surface dry? How does nature inhibit fungal growth using its own chemistry? How does nature deal with contaminated water? None of those are chemistry questions, and yet all of them open routes that the original framing closed off.
+
+I have been studying engineering for a few years and had never been taught to do that move before. Once you have done it once, you cannot un-see it. It is the kind of habit I expect to keep using for the rest of my working life, regardless of the industry I end up in.
+
+\subsection{Writing to Westerdijk}
+
+Once we had something concrete to ask about, we wrote to the Westerdijk Fungal Biodiversity Institute. Dr.\ Bart Kraak replied, and his email reset the project: by the time fungi are visible on a textile, the textile is already being damaged, so the most valuable intervention is probably not a new chemistry at all but a way to prevent attachment in the first place. Prevention beats cure.
+
+What stayed with me from that exchange was not actually the content. It was watching myself draft the original email to him three times before sending it. The Insights blind-spot of buffing something until it never ships was right there, in real time. Max eventually said, ``we should just send it,'' and we did. The reply that came back changed the whole project. If I had kept fiddling for another day, we would not have had that reset in time to act on it. That is the lesson I want to write down.
+
+
+\subsection{What working on this taught me}
+
+Two things, in order of how often I have caught myself relying on them since.
+
+\textbf{Hold the contradictions instead of resolving them too early.} Westerdijk, Tino and the biomimicry literature did not all agree with each other, and not every statement was compatible with every other one. The temptation, especially with my Blue-energy default, is to pick a winner and tidy the picture. The actual move is to let the contradictions sit side by side until the design space starts narrowing on its own. I would not have learned that without this project.
+
+\textbf{The team works because we make room for each other.} Marbeau, Max and I have different rhythms and different paces. Most of the time we are working on different pieces in parallel, time is the main constraint we run into, but when we sit down together, we pick things up easily, and the work that comes out is better than what any of us would have written alone. I had assumed coming in that the harder part of a team project would be different working styles clashing. It was not. Marbeau, Max and I are simply useful people to work with, and the friction I had braced for never really showed up.
+
+% =====================================================================
+\section{Working with Others: the WE Semester}
+% =====================================================================
+The coaching theme of Semester 2 was \emph{WE}: how I relate to other people. Semester 1's theme was \emph{ME}, and looking back at that portfolio I can see how cleanly it focused inward, my values, my shield, my Covey habits, my reactions. Semester 2 has been harder, because relating to others is not something you can solve by yourself in a quiet room.
+
+\subsection{What I noticed about my own pattern}
+
+\textbf{Reading the room without acting on it.} I am good at noticing how people feel in a meeting. I am much worse at saying what I notice. The Insights profile literally calls this out: ``modesty or reticence may prevent timely interventions.'' Once I read that sentence I started forcing myself to surface those observations out loud, ``it feels like we're stuck on the same point, do we want to park it?'', instead of just sitting with the discomfort.
+
+\subsection{What working with Marbeau and Max taught me}
+
+Marbeau, Max and I are different people with different paces. Marbeau is quicker to commit to a direction; Max is more meticulous; I sit somewhere in between and lean towards documenting what we have. The thing I expected to find difficult, three people with different working styles fitting their work together, did not actually turn out to be difficult.
+
+What was difficult was time. Between regular study, internships, and everything else this semester, we were rarely all available at once, so most of the work happened in parallel rather than together. When we did sit down, we picked things up easily. Marbeau and Max are simply useful people to work with, and there was much less friction than I had braced for.
+
+If anything, the lesson is that I made the team dynamic more complicated in my head than it was on the ground. The Insights blind-spot of over-analysing applies here too. The team works because Marbeau and Max are good at what they do and we trust each other to pick up the pieces we are not on. That is most of the story.
+
+% =====================================================================
+\section{Leadership Style: Revisited}
+% =====================================================================
+A year ago I wrote that I lead by setting a positive atmosphere, and that I needed to get better at \emph{giving more structure and direction}, because I was holding back, afraid of being too controlling. Reading that now feels accurate, but a year younger.
+
+What I see more clearly now is that when our team needs leadership in the moment, I am usually not yet the one providing it. Marbeau is closer to that role when energy needs to be brought; Max is closer when accuracy needs to be enforced. My current contribution, holding the thread, writing the careful emails, asking the slow question, matters, and I am not going to undersell it. But I am very aware that it is not yet the version of leadership I want to be able to offer.
+
+I want to learn to be a good leader. Not the ``I run the meeting'' version necessarily, but the version that picks the moment, takes initiative without being asked, and gives the team a direction when a direction is needed. I get part of the way there already; the chalets weekend started as my idea, for instance. The part I want to build is the follow-through, carrying an idea all the way rather than handing it off once it is said out loud. The structural strength I have today is a foundation, not a finished style.
+
+The Insights profile gave me a piece of vocabulary for where I am right now: \emph{Observing Coordinator}. That is an accurate description of my current default, and the Observing side of that is genuinely a strength. It is also a starting point, not a destination.
+
+% =====================================================================
+\section{Personal Development Reflection}
+% =====================================================================
+
+\subsection{Wheel of Life: comparison}
+
+In Semester 1 I tracked my Wheel of Life at the start and the end of the semester. I want to keep that practice in Semester 2, partly because comparing across longer time spans is what makes the tool useful.
+
+% Wheel of Life radar chart. To adjust a score, change the number after the angle
+% in the \foreach list below (scale 0-10).
+\begin{figure}[h!]\centering
+\begin{tikzpicture}[font=\footnotesize]
+  \def\R{3.4}
+  % concentric gridlines
+  \foreach \g in {2,4,6,8,10}{\draw[gray!30] (0,0) circle ({\R*\g/10});}
+  % spokes, labels, and data coordinates  (angle / score / label / anchor)
+  \foreach \ang/\score/\lbl/\anc in {%
+    90/6.5/{Career}/south,
+    45/6/{Money}/{south west},
+    0/4/{Health}/west,
+    315/6.5/{Friends and\\Family}/{north west},
+    270/8.0/{Significant Other\\/ Romance}/north,
+    225/5/{Personal Growth\\and Learning}/{north east},
+    180/7/{Fun, Leisure and\\Recreation}/east,
+    135/8/{Physical Environment\\(eg.\ Home)}/{south east}%
+  }{
+    \draw[gray!45] (0,0) -- (\ang:\R);
+    \node[anchor=\anc, align=center, gray!70] at (\ang:{\R+0.12}) {\lbl};
+    \coordinate (P\ang) at (\ang:{\R*\score/10});
+  }
+  % data polygon
+  \draw[blue!55!black, very thick, fill=blue!40, fill opacity=0.35]
+    (P90)--(P45)--(P0)--(P315)--(P270)--(P225)--(P180)--(P135)--cycle;
+  \foreach \ang in {90,45,0,315,270,225,180,135}{\fill[blue!55!black] (P\ang) circle (1.6pt);}
+  % scale numbers along the top spoke
+  \foreach \g in {2,4,6,8,10}{\node[gray!65, font=\tiny, fill=white, inner sep=0.6pt] at (90:{\R*\g/10}) {\g};}
+\end{tikzpicture}
+\caption{Wheel of Life, end of Semester 2.}
+\end{figure}
+
+Looking back at the Semester 1 end-of-semester wheel and the one I just filled in:
+
+\begin{itemize}
+  \item \emph{Physical Environment} is my highest point right now, and it is about to change again: I am in the middle of moving to a place of my own in Enschede, which I am genuinely excited about.
+  \item \emph{Significant Other / Romance} stayed strong and steady, much the same as a year ago.
+  \item \emph{Fun, Leisure and Recreation} has gone up. I have simply had more fun over the last few months, and I notice I protect that time better than I used to.
+  \item \emph{Money} crept up too, for a plain reason: I worked a lot this period and earned accordingly.
+  \item \emph{Career} sits in the middle. I now have a much clearer sense of where I currently fit (deep, careful, behind-the-scenes structural work) \emph{and} of where I want to grow toward: a fuller leadership role over time, not just the structural strength I already have.
+  \item \emph{Friends and Family} landed in the middle, and the number hides two opposite movements. My parents are separating, so I see my father less, which pulled it down; at the same time I have built closer, deeper friendships this year, which pulled it back up. The two roughly cancel out.
+  \item \emph{Personal Growth and Learning} dropped a little. The Honours Programme itself was real growth, but my regular studies were not: I got little new out of my previous minor or out of the internship I am doing now, and that shows in the score.
+  \item \emph{Health} is my lowest point and the one I most want to turn around. I have put on some weight this period, and the ``difficulty switching off from work'' that the Insights profile flagged does not help.
+\end{itemize}
+
+\subsection{GROW model: where I am now}
+
+\begin{center}
+\begin{tabularx}{\textwidth}{|>{\bfseries}l|X|}
+\hline
+Goal & To act on my ideas in groups \emph{before} I have worked them over privately, to make the half-formed thought speakable, knowing the team will help me finish it. \\ \hline
+Current Reality & I am much better at this than a year ago. I name disengagement when I notice it, I send rougher drafts, and I surface what I observe in meetings instead of holding it. But the perfectionism reflex is still there. Under deadline pressure I default back to ``get it right first, share later.'' \\ \hline
+Options &
+\begin{minipage}[t]{\linewidth}\begin{itemize}[topsep=0pt,leftmargin=*,itemsep=2pt]
+  \item Set a personal rule: any draft over 24 hours old gets sent, even imperfect.
+  \item Use the rough-first habit as a ``Yellow injection'' on quiet days.
+  \item Ask Marbeau and Max for direct feedback when I have done this, and when I have failed to.
+  \item Continue the coaching conversations into Semester 3 with this as an explicit thread.
+\end{itemize}\end{minipage} \\ \hline
+Will (Wrap-up) & For the ZonKlaar final phase: I commit to sharing one half-formed idea per team meeting, before I have built the argument for it. I will track this honestly, not the count, but how often I notice the urge to keep reworking it and override it. I will revisit this in the Semester 3 portfolio. \\ \hline
+\end{tabularx}
+\end{center}
+
+% =====================================================================
+\section{Conclusion}
+% =====================================================================
+If I had to compress this semester into a single sentence, it would be: \emph{I now understand the shape of my own pattern, and I can choose, in the moment, whether to follow it or push against it.}
+
+The Insights session gave me the vocabulary. The ZonKlaar project gave me the practice. The Nature Retreat gave me the cohort feeling that made it safe to try things and fail at them. The coaching conversations held all of it together.
+
+I am still the careful Blue-energy student who would rather think than speak, who refines before sharing, who reads the room without always saying what he reads. But I now know those tendencies have names, that they have costs as well as benefits, and that I have the choice to work with them rather than be worked by them.
+
+That feels like a different kind of growth than Semester 1. Less new knowledge, more honest self-knowledge. Going into Semester 3, with its international focus on \emph{think locally, act globally}, I want to keep pulling on this thread, and at the same time push myself on the leadership side: taking initiative without waiting to be asked, picking the moment when a direction is needed, doing less of the careful waiting and more of the careful acting. The structural strength I have is a foundation. The leadership style I want is the part I am still building.
+
+\end{document}
